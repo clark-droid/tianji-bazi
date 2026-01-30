@@ -1,0 +1,58 @@
+==========================================
+   部署到 Vercel - 执行步骤
+==========================================
+
+✅ Git 已配置完成
+✅ 代码已提交
+
+📋 接下来请按顺序执行：
+
+------------------------------------------
+第一步：在 GitHub 创建仓库
+------------------------------------------
+
+1. 打开浏览器，访问：
+   https://github.com/new
+
+2. 填写信息：
+   - Repository name: tianji-bazi
+   - 选择：Public（公开）
+   - 不要勾选任何选项
+   - 点击 "Create repository"
+
+3. 创建后，复制仓库地址（类似）：
+   https://github.com/zounan530/tianji-bazi.git
+
+------------------------------------------
+第二步：在终端执行这些命令
+------------------------------------------
+
+# 连接 GitHub 仓库（替换成你实际的仓库地址）
+git remote add origin https://github.com/zounan530/tianji-bazi.git
+
+# 推送到 GitHub
+git branch -M main
+git push -u origin main
+
+注意：如果提示登录，需要：
+1. 访问 https://github.com/settings/tokens
+2. 生成 Personal Access Token（选择 repo 权限）
+3. 推送时，用户名填 zounan530，密码填 token
+
+------------------------------------------
+第三步：部署到 Vercel
+------------------------------------------
+
+1. 访问：https://vercel.com
+2. 用 GitHub 账号登录
+3. 点击 "Add New Project"
+4. 选择你刚创建的仓库
+5. 添加环境变量：
+   - Name: GEMINI_API_KEY
+   - Value: AIzaSyDg7P7qvHy40snII5T399tYiKqBvPQoaIk
+6. 点击 "Deploy"
+7. 等待完成，获取网址！
+
+==========================================
+
+详细说明请查看：快速部署指南.md
