@@ -2,7 +2,7 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import { BaziData, AnalysisResult } from "../types";
 
-export const getBaziAnalysis = async (data: BaziData): Promise<AnalysisResult> => {
+export const getBaziAnalysisWithGemini = async (data: BaziData): Promise<AnalysisResult> => {
   const apiKey = process.env.GEMINI_API_KEY || process.env.API_KEY;
   if (!apiKey) {
     throw new Error("配置错误：未检测到 API 密钥，请在 .env.local 文件中设置 GEMINI_API_KEY");

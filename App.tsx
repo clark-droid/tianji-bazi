@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import BaziForm from './components/BaziForm';
 import BaziResult from './components/BaziResult';
 import { calculateBazi } from './utils/baziCalculator';
-import { getBaziAnalysis } from './services/geminiService';
+import { getBaziAnalysis } from './services/aiService';
 import { BaziData, AnalysisResult, UserInput } from './types';
 
 const App: React.FC = () => {
